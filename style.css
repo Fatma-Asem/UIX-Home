@@ -1,5 +1,5 @@
 /* Fonts: Thmanyah is NOT bundled in this repo (license). If you have
-   the font files locally, put the woff2 files in assets/fonts/thmanyah/
+   the font files locally, put the woff2 files in fonts/thmanyah/
    (that folder is git-ignored). Otherwise the fallback below is used. */
 @font-face {
   font-family: "Thmanyah Sans";
