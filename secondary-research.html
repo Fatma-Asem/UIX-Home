@@ -5,64 +5,96 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>البحث الثانوي | مرجع المصطلحات</title>
   <meta name="description" content="تحليل معلومات وبيانات موجودة أصلاً بدل ما تجمعها من الصفر.">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <header class="site-header">
-    <div class="wrap header-inner">
+    <div class="header-inner">
       <a class="brand" href="index.html">مرجع المصطلحات</a>
       <span class="tagline">كل مصطلحات UI/UX وتصميم المنتجات الرقمية في مكان واحد، مع مصادر للتعمق</span>
     </div>
   </header>
-  <main class="wrap">
+  <div class="layout">
 
-    <nav class="crumbs" aria-label="مسار الصفحة">
-      <a href="index.html">الرئيسية</a> / <span>البحث</span>
-    </nav>
-    <article class="term">
-      <header>
-        <p class="eyebrow">البحث</p>
-        <h1>البحث الثانوي</h1>
-        <p class="en">Secondary Research</p>
-      </header>
+    <aside class="sidebar" id="sidebar" aria-label="قائمة المصطلحات">
+      <label class="search">
+        <span class="sr-only">ابحث عن مصطلح</span>
+        <input type="search" id="search" placeholder="ابحث عن مصطلح" autocomplete="off">
+      </label>
+      <p class="muted count" id="count"></p>
+      <p class="empty" id="empty" hidden>مفيش مصطلح بالاسم ده. جرّب كلمة تانية.</p>
+      <nav><div class="nav-group" data-group><h2 class="nav-title">علم النفس والسلوك</h2><ul><li data-search="قوانين UX UX Laws ux-laws مجموعة مبادئ نفسية مبنية على أبحاث الإدراك، بتساعدك تتخذ قرارات تصميم أدق."><a href="ux-laws.html">قوانين UX<span class="en">UX Laws</span></a></li><li data-search="مبادئ الجشطالت Gestalt Principles gestalt-principles نظرية في الإدراك البصري بتقول إن العقل بيشوف المجموعات كوحدة واحدة مش عناصر منفصلة."><a href="gestalt-principles.html">مبادئ الجشطالت<span class="en">Gestalt Principles</span></a></li><li data-search="سيكولوجية المستخدم User Psychology user-psychology فهم الدوافع والعادات والانحيازات اللي بتحكم سلوك الناس مع المنتجات."><a href="user-psychology.html">سيكولوجية المستخدم<span class="en">User Psychology</span></a></li><li data-search="النموذج الذهني Mental Model mental-model التصور اللي المستخدم بيكونه في دماغه عن إزاي المنتج شغال."><a href="mental-model.html">النموذج الذهني<span class="en">Mental Model</span></a></li><li data-search="الأنماط المظلمة Dark Patterns dark-patterns تصميمات مقصودة بتدفع المستخدم لقرارات ما كانش هيختارها بإرادته."><a href="dark-patterns.html">الأنماط المظلمة<span class="en">Dark Patterns</span></a></li></ul></div><div class="nav-group" data-group><h2 class="nav-title">البحث</h2><ul><li data-search="البحث الأولي Primary Research primary-research بيانات بتجمعها بنفسك مباشرة من المستخدمين."><a href="primary-research.html">البحث الأولي<span class="en">Primary Research</span></a></li><li data-search="البحث الثانوي Secondary Research secondary-research تحليل معلومات وبيانات موجودة أصلاً بدل ما تجمعها من الصفر."><a href="secondary-research.html" class="active">البحث الثانوي<span class="en">Secondary Research</span></a></li><li data-search="بحث السوق Market Research market-research دراسة حجم السوق واحتياجاته واتجاهاته قبل ما تدخله."><a href="market-research.html">بحث السوق<span class="en">Market Research</span></a></li><li data-search="بحث المنافسين Competitor Research competitor-research تحليل المنتجات المنافسة عشان تعرف نقاط قوتها وضعفها والفرص المتاحة."><a href="competitor-research.html">بحث المنافسين<span class="en">Competitor Research</span></a></li></ul></div><div class="nav-group" data-group><h2 class="nav-title">المنتج والاستراتيجية</h2><ul><li data-search="استراتيجية المنتج Product Strategy product-strategy الخطة طويلة المدى اللي بتحدد المنتج لمين، وليه، وإزاي يكسب ميزة تنافسية."><a href="product-strategy.html">استراتيجية المنتج<span class="en">Product Strategy</span></a></li><li data-search="اكتشاف المنتج Product Discovery product-discovery مرحلة بتتأكد فيها إن الفكرة تستاهل تتبنى قبل ما تبني المنتج كله."><a href="product-discovery.html">اكتشاف المنتج<span class="en">Product Discovery</span></a></li><li data-search="نماذج الأعمال Business Models business-models الطريقة اللي المنتج بيكسب بيها فلوس ويغطي تكلفته."><a href="business-models.html">نماذج الأعمال<span class="en">Business Models</span></a></li></ul></div><div class="nav-group" data-group><h2 class="nav-title">التدفقات والتصميم</h2><ul><li data-search="معمارية المعلومات Information Architecture (IA) information-architecture تنظيم المحتوى وترتيبه عشان المستخدم يلاقي اللي يدوره بسهولة."><a href="information-architecture.html">معمارية المعلومات<span class="en">Information Architecture (IA)</span></a></li><li data-search="تدفق المستخدم User Flow userflow الخطوات اللي المستخدم بيمشي فيها عشان يحقق هدف معين."><a href="userflow.html">تدفق المستخدم<span class="en">User Flow</span></a></li><li data-search="تصميم التفاعل Interaction Design interaction-design تصميم طريقة تفاعل المستخدم مع المنتج واستجابة النظام له."><a href="interaction-design.html">تصميم التفاعل<span class="en">Interaction Design</span></a></li><li data-search="الـ Wireframes Wireframes wireframes رسومات بسيطة بتوضح هيكل الصفحة وترتيب العناصر من غير تفاصيل بصرية."><a href="wireframes.html">الـ Wireframes<span class="en">Wireframes</span></a></li><li data-search="النماذج الأولية (Prototyping) Prototyping prototyping نسخة تفاعلية من التصميم بتحاكي التجربة عشان تختبرها قبل البناء."><a href="prototyping.html">النماذج الأولية (Prototyping)<span class="en">Prototyping</span></a></li></ul></div></nav>
+    </aside>
+    <main class="content" id="top">
 
-      <section>
-        <h2>التعريف</h2>
-        <p>البحث الثانوي هو تحليل بيانات ومعلومات موجودة قبل كده، زي التقارير المنشورة، والدراسات الأكاديمية، ومراجعات التطبيقات، وتحليلات المواقع.</p>
-      </section>
+      <nav class="crumbs" aria-label="مسار الصفحة">
+        <a href="index.html">الرئيسية</a> / <span>البحث</span>
+      </nav>
 
-      <section>
-        <h2>ليه مهم للمصمم؟</h2>
-        <p>بيوفر وقت وفلوس، وبيساعدك تجهز أسئلة أدق للبحث الأولي، وتتجنب إعادة اختراع اللي اتعمل قبل كده.</p>
-      </section>
+      <article class="term">
+        <header>
+          <h1>البحث الثانوي</h1>
+          <p class="en">Secondary Research</p>
+          <p class="muted updated">آخر تحديث: 2026-12-09</p>
+        </header>
 
-      <section class="example">
-        <h2>مثال</h2>
-        <p>قراءة مئات مراجعات مستخدمي تطبيق منافس على متجر التطبيقات قبل ما تبدأ المقابلات، عشان تعرف الشكاوى المتكررة.</p>
-      </section>
+        <nav class="toc" aria-label="في هذه الصفحة">
+          <p class="toc-title">في هذه الصفحة</p>
+          <ul>
+            <li><a href="#definition">التعريف</a></li>
+            <li><a href="#points">النقاط الأساسية</a></li>
+            <li><a href="#why">ليه مهم للمصمم</a></li>
+            <li><a href="#example">مثال</a></li>
+            <li><a href="#mistakes">أخطاء شائعة</a></li>
+            <li><a href="#sources">مصادر للتعمق</a></li>
+          </ul>
+        </nav>
 
-      <section>
-        <h2>مصطلحات مرتبطة</h2>
-        <ul class="related"><li><a href="primary-research.html">البحث الأولي</a></li><li><a href="market-research.html">بحث السوق</a></li><li><a href="competitor-research.html">بحث المنافسين</a></li></ul>
-      </section>
+        <section id="definition">
+          <h2>التعريف</h2>
+          <p class="lead">البحث الثانوي (Secondary Research)، ويُعرف أيضاً بالبحث المكتبي، هو جمع المعلومات والنتائج الموجودة مسبقاً التي أعدّها آخرون قبل بدء المشروع، بهدف توفير الخلفية والسياق اللازمين. ولا يحل محل البحث الأولي، بل يُعد خطوة تمهيدية تكشف أين تلزم بيانات جديدة.</p>
+        </section>
 
-      <section>
-        <h2>للتعمق (مصادر خارجية)</h2>
-        <ul class="sources"><li><a href="https://www.nngroup.com" target="_blank" rel="noopener noreferrer">Nielsen Norman Group</a> <span class="badge">مصدر خارجي</span></li></ul>
-      </section>
-    </article>
-    <p class="muted updated">آخر تحديث: 2026-12-09</p>
+        <section id="points">
+          <h2>النقاط الأساسية</h2>
+          <ol class="points"><li class="point"><span class="num">01</span><div><h3>المصادر الداخلية</h3><p>تشمل نتائج الأبحاث السابقة للمؤسسة، وخرائط رحلة المستخدم، ومخططات الخدمة، ومستودعات البحث الداخلية.</p></div></li><li class="point"><span class="num">02</span><div><h3>المصادر الخارجية</h3><p>تشمل المجلات الأكاديمية والمكتبات، وقواعد البيانات المفتوحة، والأوراق البيضاء الصادرة عن جهات موثوقة، والبيانات الحكومية.</p></div></li><li class="point"><span class="num">03</span><div><h3>تقييم جودة المصدر</h3><p>الدراسات المحكّمة أكثر موثوقية، والدراسة التي لا تصف منهجيتها تُعد علامة تحذير، والمقالات الرأيية والمواد التسويقية تحتاج إلى حذر.</p></div></li><li class="point"><span class="num">04</span><div><h3>السجلات الموجودة</h3><p>سجلات خدمة العملاء وسجلات البحث داخل المنتج تُعد بيانات قائمة يمكن تحليلها دون جمع جديد.</p></div></li><li class="point"><span class="num">05</span><div><h3>ملاءمة النتائج لجمهورك</h3><p>قد لا تنطبق نتائج دراسة على فئة مختلفة من المستخدمين، فنمط ثبتت صحته لدى الشباب قد لا يصدق على كبار السن.</p></div></li></ol>
+        </section>
+
+        <section id="why">
+          <h2>ليه مهم للمصمم؟</h2>
+          <p>يوفر البحث الثانوي وقتاً وتكلفة، ويكشف ما هو معروف مسبقاً عن المجال والمستخدمين قبل أن يبدأ الفريق بتصميم أسئلة بحث جديدة. كما يساعد على تحديد نطاق المشروع وإقناع أصحاب القرار بالأولويات. ومع ذلك، يبقى مصمم المنتج بحاجة إلى ملاحظة المستخدمين مباشرة لأن هذه البيانات لا تغني عنها.</p>
+        </section>
+
+        <section id="example" class="example">
+          <h2>مثال</h2>
+          <p>شركة تطوّر تطبيقاً لحجز المواعيد في العيادات الطبية تراجع دراسات منشورة عن سلوك المرضى في حجز المواعيد، وتحلل سجلات مركز الاتصال لديها لمعرفة الأسئلة الأكثر تكراراً، ثم تحدد المواضع التي تحتاج إلى مقابلات مع المرضى.</p>
+        </section>
+
+        <section id="mistakes">
+          <h2>أخطاء شائعة</h2>
+          <ul class="mistakes"><li>قبول مصدر دون التحقق من منهجيته أو من احتمال تحيّزه، كمقالات الرأي أو تقارير الشركات التي تبيع منتجاً معيناً.</li><li>تعميم نتائج دراسة على فئة مستخدمين أو سياق مختلف عن الذي أُجريت فيه.</li></ul>
+        </section>
+
+        <section id="sources">
+          <h2>مصادر للتعمق</h2>
+          <p class="muted">الروابط دي مصادر خارجية، وبنعرضها للتعمق. المحتوى فوق مكتوب بتلخيص ليها.</p>
+          <ul class="sources"><li><a href="https://www.nngroup.com/articles/secondary-research-in-ux/" target="_blank" rel="noopener noreferrer">secondary research in ux</a><span class="badge">مصدر خارجي</span><p class="muted">يشرح الخطوات الأربع للبحث الثانوي، ومصادره الداخلية والخارجية، وحدود استخدامه.</p></li><li><a href="https://www.uxpin.com/studio/blog/desk-research/" target="_blank" rel="noopener noreferrer">Desk Research in UX: Definition, Methods &amp; Step-by-Step Guide (2026)</a><span class="badge">مصدر خارجي</span><p class="muted">يعرض أساليب البحث المكتبي وطرق تنظيم النتائج وحدود هذا النوع من البحث، ويروّج لأدوات الشركة في جزء منه.</p></li><li><a href="https://www.qualtrics.com/articles/strategy-research/primary-vs-secondary-research/" target="_blank" rel="noopener noreferrer">Primary vs secondary research – what’s the difference?</a><span class="badge">مصدر خارجي</span><p class="muted">يحدد أنواع المصادر الثانوية مثل التقارير الحكومية والمجلات المحكّمة، ومزايا البحث الثانوي وعيوبه.</p></li></ul>
+        </section>
+
+        <section>
+          <h2>مصطلحات مرتبطة</h2>
+          <ul class="related"><li><a href="primary-research.html">البحث الأولي</a></li><li><a href="market-research.html">بحث السوق</a></li><li><a href="competitor-research.html">بحث المنافسين</a></li></ul>
+        </section>
+
+        <nav class="pager" aria-label="التنقل بين المصطلحات"><a class="pager-link prev" href="primary-research.html"><span>السابق</span>البحث الأولي</a><a class="pager-link next" href="market-research.html"><span>التالي</span>بحث السوق</a></nav>
+      </article>
     
-  </main>
-  <footer class="site-footer">
-    <div class="wrap">
-      <p>آخر تحديث: 2026-12-09. المصادر الخارجية ملك لأصحابها، والروابط للتعمق فقط.</p>
-    </div>
-  </footer>
+    </main>
+  </div>
   <script src="app.js" defer></script>
 </body>
 </html>

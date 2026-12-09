@@ -5,64 +5,96 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>تصميم التفاعل | مرجع المصطلحات</title>
   <meta name="description" content="تصميم طريقة تفاعل المستخدم مع المنتج واستجابة النظام له.">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <header class="site-header">
-    <div class="wrap header-inner">
+    <div class="header-inner">
       <a class="brand" href="index.html">مرجع المصطلحات</a>
       <span class="tagline">كل مصطلحات UI/UX وتصميم المنتجات الرقمية في مكان واحد، مع مصادر للتعمق</span>
     </div>
   </header>
-  <main class="wrap">
+  <div class="layout">
 
-    <nav class="crumbs" aria-label="مسار الصفحة">
-      <a href="index.html">الرئيسية</a> / <span>التدفقات والتصميم</span>
-    </nav>
-    <article class="term">
-      <header>
-        <p class="eyebrow">التدفقات والتصميم</p>
-        <h1>تصميم التفاعل</h1>
-        <p class="en">Interaction Design</p>
-      </header>
+    <aside class="sidebar" id="sidebar" aria-label="قائمة المصطلحات">
+      <label class="search">
+        <span class="sr-only">ابحث عن مصطلح</span>
+        <input type="search" id="search" placeholder="ابحث عن مصطلح" autocomplete="off">
+      </label>
+      <p class="muted count" id="count"></p>
+      <p class="empty" id="empty" hidden>مفيش مصطلح بالاسم ده. جرّب كلمة تانية.</p>
+      <nav><div class="nav-group" data-group><h2 class="nav-title">علم النفس والسلوك</h2><ul><li data-search="قوانين UX UX Laws ux-laws مجموعة مبادئ نفسية مبنية على أبحاث الإدراك، بتساعدك تتخذ قرارات تصميم أدق."><a href="ux-laws.html">قوانين UX<span class="en">UX Laws</span></a></li><li data-search="مبادئ الجشطالت Gestalt Principles gestalt-principles نظرية في الإدراك البصري بتقول إن العقل بيشوف المجموعات كوحدة واحدة مش عناصر منفصلة."><a href="gestalt-principles.html">مبادئ الجشطالت<span class="en">Gestalt Principles</span></a></li><li data-search="سيكولوجية المستخدم User Psychology user-psychology فهم الدوافع والعادات والانحيازات اللي بتحكم سلوك الناس مع المنتجات."><a href="user-psychology.html">سيكولوجية المستخدم<span class="en">User Psychology</span></a></li><li data-search="النموذج الذهني Mental Model mental-model التصور اللي المستخدم بيكونه في دماغه عن إزاي المنتج شغال."><a href="mental-model.html">النموذج الذهني<span class="en">Mental Model</span></a></li><li data-search="الأنماط المظلمة Dark Patterns dark-patterns تصميمات مقصودة بتدفع المستخدم لقرارات ما كانش هيختارها بإرادته."><a href="dark-patterns.html">الأنماط المظلمة<span class="en">Dark Patterns</span></a></li></ul></div><div class="nav-group" data-group><h2 class="nav-title">البحث</h2><ul><li data-search="البحث الأولي Primary Research primary-research بيانات بتجمعها بنفسك مباشرة من المستخدمين."><a href="primary-research.html">البحث الأولي<span class="en">Primary Research</span></a></li><li data-search="البحث الثانوي Secondary Research secondary-research تحليل معلومات وبيانات موجودة أصلاً بدل ما تجمعها من الصفر."><a href="secondary-research.html">البحث الثانوي<span class="en">Secondary Research</span></a></li><li data-search="بحث السوق Market Research market-research دراسة حجم السوق واحتياجاته واتجاهاته قبل ما تدخله."><a href="market-research.html">بحث السوق<span class="en">Market Research</span></a></li><li data-search="بحث المنافسين Competitor Research competitor-research تحليل المنتجات المنافسة عشان تعرف نقاط قوتها وضعفها والفرص المتاحة."><a href="competitor-research.html">بحث المنافسين<span class="en">Competitor Research</span></a></li></ul></div><div class="nav-group" data-group><h2 class="nav-title">المنتج والاستراتيجية</h2><ul><li data-search="استراتيجية المنتج Product Strategy product-strategy الخطة طويلة المدى اللي بتحدد المنتج لمين، وليه، وإزاي يكسب ميزة تنافسية."><a href="product-strategy.html">استراتيجية المنتج<span class="en">Product Strategy</span></a></li><li data-search="اكتشاف المنتج Product Discovery product-discovery مرحلة بتتأكد فيها إن الفكرة تستاهل تتبنى قبل ما تبني المنتج كله."><a href="product-discovery.html">اكتشاف المنتج<span class="en">Product Discovery</span></a></li><li data-search="نماذج الأعمال Business Models business-models الطريقة اللي المنتج بيكسب بيها فلوس ويغطي تكلفته."><a href="business-models.html">نماذج الأعمال<span class="en">Business Models</span></a></li></ul></div><div class="nav-group" data-group><h2 class="nav-title">التدفقات والتصميم</h2><ul><li data-search="معمارية المعلومات Information Architecture (IA) information-architecture تنظيم المحتوى وترتيبه عشان المستخدم يلاقي اللي يدوره بسهولة."><a href="information-architecture.html">معمارية المعلومات<span class="en">Information Architecture (IA)</span></a></li><li data-search="تدفق المستخدم User Flow userflow الخطوات اللي المستخدم بيمشي فيها عشان يحقق هدف معين."><a href="userflow.html">تدفق المستخدم<span class="en">User Flow</span></a></li><li data-search="تصميم التفاعل Interaction Design interaction-design تصميم طريقة تفاعل المستخدم مع المنتج واستجابة النظام له."><a href="interaction-design.html" class="active">تصميم التفاعل<span class="en">Interaction Design</span></a></li><li data-search="الـ Wireframes Wireframes wireframes رسومات بسيطة بتوضح هيكل الصفحة وترتيب العناصر من غير تفاصيل بصرية."><a href="wireframes.html">الـ Wireframes<span class="en">Wireframes</span></a></li><li data-search="النماذج الأولية (Prototyping) Prototyping prototyping نسخة تفاعلية من التصميم بتحاكي التجربة عشان تختبرها قبل البناء."><a href="prototyping.html">النماذج الأولية (Prototyping)<span class="en">Prototyping</span></a></li></ul></div></nav>
+    </aside>
+    <main class="content" id="top">
 
-      <section>
-        <h2>التعريف</h2>
-        <p>تصميم التفاعل هو تصميم الطريقة اللي المستخدم بيتفاعل بيها مع المنتج، وإزاي النظام بيستجيب، زي الأزرار والحركات والتغذية الراجعة (Feedback) وحالات التحميل والخطأ والنجاح.</p>
-      </section>
+      <nav class="crumbs" aria-label="مسار الصفحة">
+        <a href="index.html">الرئيسية</a> / <span>التدفقات والتصميم</span>
+      </nav>
 
-      <section>
-        <h2>ليه مهم للمصمم؟</h2>
-        <p>التفاعل الجيد بيخلي المستخدم حاسس إنه متحكم، وبيقلل الشك: هل الإجراء اتنفذ ولا لأ؟</p>
-      </section>
+      <article class="term">
+        <header>
+          <h1>تصميم التفاعل</h1>
+          <p class="en">Interaction Design</p>
+          <p class="muted updated">آخر تحديث: 2026-12-09</p>
+        </header>
 
-      <section class="example">
-        <h2>مثال</h2>
-        <p>زرار الإرسال بيتحول لحالة &#x27;جاري الإرسال&#x27;، وبعدين &#x27;تم الإرسال&#x27;، عشان المستخدم يعرف إن الطلب وصل.</p>
-      </section>
+        <nav class="toc" aria-label="في هذه الصفحة">
+          <p class="toc-title">في هذه الصفحة</p>
+          <ul>
+            <li><a href="#definition">التعريف</a></li>
+            <li><a href="#points">النقاط الأساسية</a></li>
+            <li><a href="#why">ليه مهم للمصمم</a></li>
+            <li><a href="#example">مثال</a></li>
+            <li><a href="#mistakes">أخطاء شائعة</a></li>
+            <li><a href="#sources">مصادر للتعمق</a></li>
+          </ul>
+        </nav>
 
-      <section>
-        <h2>مصطلحات مرتبطة</h2>
-        <ul class="related"><li><a href="userflow.html">تدفق المستخدم</a></li><li><a href="dark-patterns.html">الأنماط المظلمة</a></li><li><a href="prototyping.html">النماذج الأولية (Prototyping)</a></li></ul>
-      </section>
+        <section id="definition">
+          <h2>التعريف</h2>
+          <p class="lead">تصميم التفاعل (Interaction Design) هو تصميم سلوك المنتجات الرقمية وطريقة استجابتها لمستخدميها، بحيث يصل المستخدم إلى أهدافه بأسهل طريقة ممكنة. يهتم بالحركة والصوت والتغذية الراجعة والتسلسل، لا بالشكل البصري وحده. ويعتمد على الاستكشاف والنماذج الأولية السريعة والتقييم المستمر مع المستخدمين.</p>
+        </section>
 
-      <section>
-        <h2>للتعمق (مصادر خارجية)</h2>
-        <ul class="sources"><li><a href="https://www.interaction-design.org" target="_blank" rel="noopener noreferrer">Interaction Design Foundation</a> <span class="badge">مصدر خارجي</span></li></ul>
-      </section>
-    </article>
-    <p class="muted updated">آخر تحديث: 2026-12-09</p>
+        <section id="points">
+          <h2>النقاط الأساسية</h2>
+          <ol class="points"><li class="point"><span class="num">01</span><div><h3>تصميم السلوك</h3><p>تحديد ما يفعله المستخدم داخل المنتج وكيف يستجيب المنتج لكل إجراء، وهو الجانب الذي يحدد الإحساس بالسهولة أو الإرباك.</p></div></li><li class="point"><span class="num">02</span><div><h3>الأبعاد الخمسة</h3><p>تنظر هذه المقاربة إلى الكلمات والتمثيل البصري والمساحة والزمن كالحركة والصوت وتتبع التقدم، إضافة إلى السلوك نفسه.</p></div></li><li class="point"><span class="num">03</span><div><h3>التغذية الراجعة</h3><p>إشعار المستخدم بما حدث بعد كل إجراء، كي لا يتساءل إن كان الضغط قد وصل أم لا.</p></div></li><li class="point"><span class="num">04</span><div><h3>إشراك المستخدم</h3><p>فهم المستخدمين عبر البحث وبناء الشخصيات الافتراضية، ثم تقييم التصميم باختبارات الاستخدام.</p></div></li><li class="point"><span class="num">05</span><div><h3>الاستكشاف المتكرر</h3><p>بناء نماذج أولية سريعة وتجربتها، مع إعادة النظر في صياغة المشكلة مع تطور الحلول بدلاً من تثبيتها مسبقاً.</p></div></li></ol>
+        </section>
+
+        <section id="why">
+          <h2>ليه مهم للمصمم؟</h2>
+          <p>يحدد تصميم التفاعل الإحساس الفعلي بالسهولة أو الإرباك عند استخدام المنتج، لأن كل نقرة وانتظار ورسالة خطأ جزء من التجربة. ويساعد المصمم على التفكير فيما يستطيع المستخدم فعله داخل الواجهة، وهل يحصل على تأكيد بعد كل إجراء. كما يربط بين البحث والنماذج الأولية والاختبار في حلقة واحدة.</p>
+        </section>
+
+        <section id="example" class="example">
+          <h2>مثال</h2>
+          <p>في تطبيق لحجز المواعيد، يحدد فريق التفاعل ما يحدث عند الضغط على زر «تأكيد الحجز»: هل يظهر مؤشر تحميل واضح؟ هل يتحول الزر إلى علامة صح بعد النجاح؟ وماذا يحدث إذا انقطع الاتصال في منتصف العملية؟ كل هذه قرارات سلوكية تتجاوز شكل الزر نفسه.</p>
+        </section>
+
+        <section id="mistakes">
+          <h2>أخطاء شائعة</h2>
+          <ul class="mistakes"><li>الاكتفاء بجمال الشكل البصري وإهمال كيفية استجابة المنتج للإجراءات المختلفة.</li><li>ترك المستخدم دون تغذية راجعة بعد الضغط على زر، فيكرر النقر ويشك في أن شيئاً قد حدث.</li><li>تأجيل اختبار التفاعل مع المستخدمين حتى نهاية المشروع، بدلاً من تجربة النماذج الأولية في مراحل مبكرة.</li></ul>
+        </section>
+
+        <section id="sources">
+          <h2>مصادر للتعمق</h2>
+          <p class="muted">الروابط دي مصادر خارجية، وبنعرضها للتعمق. المحتوى فوق مكتوب بتلخيص ليها.</p>
+          <ul class="sources"><li><a href="https://ixdf.org/encyclopedia/interaction_design.html" target="_blank" rel="noopener noreferrer">1. Interaction Design - brief intro</a><span class="badge">مصدر خارجي</span><p class="muted">يعرّف المجال ويعرض أبعاده الخمسة والتخصصات التي يستند إليها.</p></li><li><a href="https://ixdf.org/literature/article/what-is-interaction-design?ep=uxnow" target="_blank" rel="noopener noreferrer">What is Interaction Design</a><span class="badge">مصدر خارجي</span><p class="muted">يوضح الفرق بين تصميم التفاعل وتجربة المستخدم الأوسع، ويشرح دور المستخدم في العملية.</p></li></ul>
+        </section>
+
+        <section>
+          <h2>مصطلحات مرتبطة</h2>
+          <ul class="related"><li><a href="userflow.html">تدفق المستخدم</a></li><li><a href="dark-patterns.html">الأنماط المظلمة</a></li><li><a href="prototyping.html">النماذج الأولية (Prototyping)</a></li></ul>
+        </section>
+
+        <nav class="pager" aria-label="التنقل بين المصطلحات"><a class="pager-link prev" href="userflow.html"><span>السابق</span>تدفق المستخدم</a><a class="pager-link next" href="wireframes.html"><span>التالي</span>الـ Wireframes</a></nav>
+      </article>
     
-  </main>
-  <footer class="site-footer">
-    <div class="wrap">
-      <p>آخر تحديث: 2026-12-09. المصادر الخارجية ملك لأصحابها، والروابط للتعمق فقط.</p>
-    </div>
-  </footer>
+    </main>
+  </div>
   <script src="app.js" defer></script>
 </body>
 </html>

@@ -5,64 +5,96 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>نماذج الأعمال | مرجع المصطلحات</title>
   <meta name="description" content="الطريقة اللي المنتج بيكسب بيها فلوس ويغطي تكلفته.">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <header class="site-header">
-    <div class="wrap header-inner">
+    <div class="header-inner">
       <a class="brand" href="index.html">مرجع المصطلحات</a>
       <span class="tagline">كل مصطلحات UI/UX وتصميم المنتجات الرقمية في مكان واحد، مع مصادر للتعمق</span>
     </div>
   </header>
-  <main class="wrap">
+  <div class="layout">
 
-    <nav class="crumbs" aria-label="مسار الصفحة">
-      <a href="index.html">الرئيسية</a> / <span>المنتج والاستراتيجية</span>
-    </nav>
-    <article class="term">
-      <header>
-        <p class="eyebrow">المنتج والاستراتيجية</p>
-        <h1>نماذج الأعمال</h1>
-        <p class="en">Business Models</p>
-      </header>
+    <aside class="sidebar" id="sidebar" aria-label="قائمة المصطلحات">
+      <label class="search">
+        <span class="sr-only">ابحث عن مصطلح</span>
+        <input type="search" id="search" placeholder="ابحث عن مصطلح" autocomplete="off">
+      </label>
+      <p class="muted count" id="count"></p>
+      <p class="empty" id="empty" hidden>مفيش مصطلح بالاسم ده. جرّب كلمة تانية.</p>
+      <nav><div class="nav-group" data-group><h2 class="nav-title">علم النفس والسلوك</h2><ul><li data-search="قوانين UX UX Laws ux-laws مجموعة مبادئ نفسية مبنية على أبحاث الإدراك، بتساعدك تتخذ قرارات تصميم أدق."><a href="ux-laws.html">قوانين UX<span class="en">UX Laws</span></a></li><li data-search="مبادئ الجشطالت Gestalt Principles gestalt-principles نظرية في الإدراك البصري بتقول إن العقل بيشوف المجموعات كوحدة واحدة مش عناصر منفصلة."><a href="gestalt-principles.html">مبادئ الجشطالت<span class="en">Gestalt Principles</span></a></li><li data-search="سيكولوجية المستخدم User Psychology user-psychology فهم الدوافع والعادات والانحيازات اللي بتحكم سلوك الناس مع المنتجات."><a href="user-psychology.html">سيكولوجية المستخدم<span class="en">User Psychology</span></a></li><li data-search="النموذج الذهني Mental Model mental-model التصور اللي المستخدم بيكونه في دماغه عن إزاي المنتج شغال."><a href="mental-model.html">النموذج الذهني<span class="en">Mental Model</span></a></li><li data-search="الأنماط المظلمة Dark Patterns dark-patterns تصميمات مقصودة بتدفع المستخدم لقرارات ما كانش هيختارها بإرادته."><a href="dark-patterns.html">الأنماط المظلمة<span class="en">Dark Patterns</span></a></li></ul></div><div class="nav-group" data-group><h2 class="nav-title">البحث</h2><ul><li data-search="البحث الأولي Primary Research primary-research بيانات بتجمعها بنفسك مباشرة من المستخدمين."><a href="primary-research.html">البحث الأولي<span class="en">Primary Research</span></a></li><li data-search="البحث الثانوي Secondary Research secondary-research تحليل معلومات وبيانات موجودة أصلاً بدل ما تجمعها من الصفر."><a href="secondary-research.html">البحث الثانوي<span class="en">Secondary Research</span></a></li><li data-search="بحث السوق Market Research market-research دراسة حجم السوق واحتياجاته واتجاهاته قبل ما تدخله."><a href="market-research.html">بحث السوق<span class="en">Market Research</span></a></li><li data-search="بحث المنافسين Competitor Research competitor-research تحليل المنتجات المنافسة عشان تعرف نقاط قوتها وضعفها والفرص المتاحة."><a href="competitor-research.html">بحث المنافسين<span class="en">Competitor Research</span></a></li></ul></div><div class="nav-group" data-group><h2 class="nav-title">المنتج والاستراتيجية</h2><ul><li data-search="استراتيجية المنتج Product Strategy product-strategy الخطة طويلة المدى اللي بتحدد المنتج لمين، وليه، وإزاي يكسب ميزة تنافسية."><a href="product-strategy.html">استراتيجية المنتج<span class="en">Product Strategy</span></a></li><li data-search="اكتشاف المنتج Product Discovery product-discovery مرحلة بتتأكد فيها إن الفكرة تستاهل تتبنى قبل ما تبني المنتج كله."><a href="product-discovery.html">اكتشاف المنتج<span class="en">Product Discovery</span></a></li><li data-search="نماذج الأعمال Business Models business-models الطريقة اللي المنتج بيكسب بيها فلوس ويغطي تكلفته."><a href="business-models.html" class="active">نماذج الأعمال<span class="en">Business Models</span></a></li></ul></div><div class="nav-group" data-group><h2 class="nav-title">التدفقات والتصميم</h2><ul><li data-search="معمارية المعلومات Information Architecture (IA) information-architecture تنظيم المحتوى وترتيبه عشان المستخدم يلاقي اللي يدوره بسهولة."><a href="information-architecture.html">معمارية المعلومات<span class="en">Information Architecture (IA)</span></a></li><li data-search="تدفق المستخدم User Flow userflow الخطوات اللي المستخدم بيمشي فيها عشان يحقق هدف معين."><a href="userflow.html">تدفق المستخدم<span class="en">User Flow</span></a></li><li data-search="تصميم التفاعل Interaction Design interaction-design تصميم طريقة تفاعل المستخدم مع المنتج واستجابة النظام له."><a href="interaction-design.html">تصميم التفاعل<span class="en">Interaction Design</span></a></li><li data-search="الـ Wireframes Wireframes wireframes رسومات بسيطة بتوضح هيكل الصفحة وترتيب العناصر من غير تفاصيل بصرية."><a href="wireframes.html">الـ Wireframes<span class="en">Wireframes</span></a></li><li data-search="النماذج الأولية (Prototyping) Prototyping prototyping نسخة تفاعلية من التصميم بتحاكي التجربة عشان تختبرها قبل البناء."><a href="prototyping.html">النماذج الأولية (Prototyping)<span class="en">Prototyping</span></a></li></ul></div></nav>
+    </aside>
+    <main class="content" id="top">
 
-      <section>
-        <h2>التعريف</h2>
-        <p>نموذج العمل هو الطريقة اللي المنتج بيحقق بيها دخل، زي الاشتراك الشهري، أو العمولة على كل معاملة، أو الإعلانات، أو الفريميوم (مجاني مع ميزات مدفوعة)، أو البيع المباشر.</p>
-      </section>
+      <nav class="crumbs" aria-label="مسار الصفحة">
+        <a href="index.html">الرئيسية</a> / <span>المنتج والاستراتيجية</span>
+      </nav>
 
-      <section>
-        <h2>ليه مهم للمصمم؟</h2>
-        <p>القرار ده بيأثر على التصميم نفسه: لو المنتج بيعتمد على الإعلانات، هتحتاج تصمم مساحات للإعلان، ولو بيعتمد على الاشتراك، لازم الترقية تكون واضحة وسهلة بدون أنماط مظلمة.</p>
-      </section>
+      <article class="term">
+        <header>
+          <h1>نماذج الأعمال</h1>
+          <p class="en">Business Models</p>
+          <p class="muted updated">آخر تحديث: 2026-12-09</p>
+        </header>
 
-      <section class="example">
-        <h2>مثال</h2>
-        <p>تطبيق توصيل بياخد عمولة من المطعم، وتطبيق تعليمي بيعمل اشتراك شهري للمحتوى.</p>
-      </section>
+        <nav class="toc" aria-label="في هذه الصفحة">
+          <p class="toc-title">في هذه الصفحة</p>
+          <ul>
+            <li><a href="#definition">التعريف</a></li>
+            <li><a href="#points">النقاط الأساسية</a></li>
+            <li><a href="#why">ليه مهم للمصمم</a></li>
+            <li><a href="#example">مثال</a></li>
+            <li><a href="#mistakes">أخطاء شائعة</a></li>
+            <li><a href="#sources">مصادر للتعمق</a></li>
+          </ul>
+        </nav>
 
-      <section>
-        <h2>مصطلحات مرتبطة</h2>
-        <ul class="related"><li><a href="product-strategy.html">استراتيجية المنتج</a></li><li><a href="market-research.html">بحث السوق</a></li><li><a href="dark-patterns.html">الأنماط المظلمة</a></li></ul>
-      </section>
+        <section id="definition">
+          <h2>التعريف</h2>
+          <p class="lead">نموذج الأعمال (Business Model) هو وصف لكيفية قيام المؤسسة بخلق القيمة وتقديمها والاستفادة منها. ويُستخدم عادةً في صورة لوحة واحدة مثل لوحة نموذج الأعمال (Business Model Canvas)، لتصوير النموذج بوضوح ومناقشته وتعديله ومقارنته ببدائل أخرى.</p>
+        </section>
 
-      <section>
-        <h2>للتعمق (مصادر خارجية)</h2>
-        <ul class="sources"><li><a href="https://www.strategyzer.com" target="_blank" rel="noopener noreferrer">Strategyzer: Business Model Canvas</a> <span class="badge">مصدر خارجي</span></li></ul>
-      </section>
-    </article>
-    <p class="muted updated">آخر تحديث: 2026-12-09</p>
+        <section id="points">
+          <h2>النقاط الأساسية</h2>
+          <ol class="points"><li class="point"><span class="num">01</span><div><h3>الرغبة: هل يريد العملاء ذلك؟</h3><p>تشمل هذه المنطقة شرائح العملاء وعروض القيمة وقنوات الوصول إليهم وطبيعة العلاقة معهم، وهي تجيب عن سؤال ما إذا كان العملاء يريدون ما نقدمه.</p></div></li><li class="point"><span class="num">02</span><div><h3>الجدوى المالية: هل يستحق الأمر البناء؟</h3><p>تتعلق بمصادر الإيراد وهيكل التكاليف، أي ما إذا كانت القيمة المقدَّمة تبرر الاستمرار اقتصادياً.</p></div></li><li class="point"><span class="num">03</span><div><h3>القدرة على التنفيذ: هل يمكننا تقديم القيمة؟</h3><p>تشمل الموارد الرئيسية والأنشطة الأساسية والشراكات اللازمة لتقديم العرض فعلياً.</p></div></li><li class="point"><span class="num">04</span><div><h3>التكيّف مع التغيير</h3><p>يُنظر إلى قوى الصناعة والسوق والاتجاهات التقنية والتنظيمية والظروف الاقتصادية الكلية كبُعد رابع، لأن النموذج يجب أن يصمد أمام التغيّر وليس فقط أن يعمل اليوم.</p></div></li><li class="point"><span class="num">05</span><div><h3>النموذج فرضية قابلة للاختبار</h3><p>تُعامَل لوحة النموذج كادعاء يُختبر ويُراجَع مع تراكم الأدلة، وليس كخطة نهائية مكتملة.</p></div></li></ol>
+        </section>
+
+        <section id="why">
+          <h2>ليه مهم للمصمم؟</h2>
+          <p>تساعد أدوات نماذج الأعمال مصممي المنتج على ربط قرارات تجربة المستخدم بمصادر الإيراد وتكاليف التشغيل، فلا تُصمَّم ميزة تبدو مرغوبة لكنها لا تستطيع الاستمرار مالياً أو تشغيلياً. كما توفر لغة مشتركة مع الإدارة والفرق الأخرى لمناقشة الخيارات.</p>
+        </section>
+
+        <section id="example" class="example">
+          <h2>مثال</h2>
+          <p>تطبيق اشتراك موسيقى يوازن بين نموذج اشتراك شهري ونموذج مجاني مدعوم بالإعلانات. توضح اللوحة كيف تختلف شريحة العملاء والإيرادات والتكاليف في كل خيار، فيُختبر الخيار الأول بتجربة صغيرة قبل الالتزام الكامل به.</p>
+        </section>
+
+        <section id="mistakes">
+          <h2>أخطاء شائعة</h2>
+          <ul class="mistakes"><li>الخلط بين نموذج الأعمال والخطة التسويقية أو قائمة الميزات، فنموذج الأعمال يصف كيف تُخلق القيمة وتُكسب، لا ما الذي سيُطلق في الربع القادم.</li><li>التعامل مع لوحة النموذج كخطة نهائية لا تُراجع، في حين أنها تُختبر وتُعدَّل مع ظهور الأدلة.</li><li>إغفال عوامل التغيير الخارجية مثل تبدل السوق أو التقنية أو التنظيم عند تقييم متانة النموذج.</li></ul>
+        </section>
+
+        <section id="sources">
+          <h2>مصادر للتعمق</h2>
+          <p class="muted">الروابط دي مصادر خارجية، وبنعرضها للتعمق. المحتوى فوق مكتوب بتلخيص ليها.</p>
+          <ul class="sources"><li><a href="https://strategyzer.com/canvas/business-model-canvas" target="_blank" rel="noopener noreferrer">The official tool · From the creators</a><span class="badge">مصدر خارجي</span><p class="muted">يصف اللوحة التسع وغرضها، ويقترح التعامل معها كادعاء قابل للتعديل وليس خطة نهائية.</p></li><li><a href="https://www.strategyzer.com/expertise/business-models" target="_blank" rel="noopener noreferrer">Table of contents</a><span class="badge">مصدر خارجي</span><p class="muted">يعرّف نموذج الأعمال ويقسّم مكوناته إلى الرغبة والجدوى والقدرة على التنفيذ والتكيّف.</p></li></ul>
+        </section>
+
+        <section>
+          <h2>مصطلحات مرتبطة</h2>
+          <ul class="related"><li><a href="product-strategy.html">استراتيجية المنتج</a></li><li><a href="market-research.html">بحث السوق</a></li><li><a href="dark-patterns.html">الأنماط المظلمة</a></li></ul>
+        </section>
+
+        <nav class="pager" aria-label="التنقل بين المصطلحات"><a class="pager-link prev" href="product-discovery.html"><span>السابق</span>اكتشاف المنتج</a><a class="pager-link next" href="information-architecture.html"><span>التالي</span>معمارية المعلومات</a></nav>
+      </article>
     
-  </main>
-  <footer class="site-footer">
-    <div class="wrap">
-      <p>آخر تحديث: 2026-12-09. المصادر الخارجية ملك لأصحابها، والروابط للتعمق فقط.</p>
-    </div>
-  </footer>
+    </main>
+  </div>
   <script src="app.js" defer></script>
 </body>
 </html>

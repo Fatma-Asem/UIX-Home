@@ -5,64 +5,96 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>استراتيجية المنتج | مرجع المصطلحات</title>
   <meta name="description" content="الخطة طويلة المدى اللي بتحدد المنتج لمين، وليه، وإزاي يكسب ميزة تنافسية.">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <header class="site-header">
-    <div class="wrap header-inner">
+    <div class="header-inner">
       <a class="brand" href="index.html">مرجع المصطلحات</a>
       <span class="tagline">كل مصطلحات UI/UX وتصميم المنتجات الرقمية في مكان واحد، مع مصادر للتعمق</span>
     </div>
   </header>
-  <main class="wrap">
+  <div class="layout">
 
-    <nav class="crumbs" aria-label="مسار الصفحة">
-      <a href="index.html">الرئيسية</a> / <span>المنتج والاستراتيجية</span>
-    </nav>
-    <article class="term">
-      <header>
-        <p class="eyebrow">المنتج والاستراتيجية</p>
-        <h1>استراتيجية المنتج</h1>
-        <p class="en">Product Strategy</p>
-      </header>
+    <aside class="sidebar" id="sidebar" aria-label="قائمة المصطلحات">
+      <label class="search">
+        <span class="sr-only">ابحث عن مصطلح</span>
+        <input type="search" id="search" placeholder="ابحث عن مصطلح" autocomplete="off">
+      </label>
+      <p class="muted count" id="count"></p>
+      <p class="empty" id="empty" hidden>مفيش مصطلح بالاسم ده. جرّب كلمة تانية.</p>
+      <nav><div class="nav-group" data-group><h2 class="nav-title">علم النفس والسلوك</h2><ul><li data-search="قوانين UX UX Laws ux-laws مجموعة مبادئ نفسية مبنية على أبحاث الإدراك، بتساعدك تتخذ قرارات تصميم أدق."><a href="ux-laws.html">قوانين UX<span class="en">UX Laws</span></a></li><li data-search="مبادئ الجشطالت Gestalt Principles gestalt-principles نظرية في الإدراك البصري بتقول إن العقل بيشوف المجموعات كوحدة واحدة مش عناصر منفصلة."><a href="gestalt-principles.html">مبادئ الجشطالت<span class="en">Gestalt Principles</span></a></li><li data-search="سيكولوجية المستخدم User Psychology user-psychology فهم الدوافع والعادات والانحيازات اللي بتحكم سلوك الناس مع المنتجات."><a href="user-psychology.html">سيكولوجية المستخدم<span class="en">User Psychology</span></a></li><li data-search="النموذج الذهني Mental Model mental-model التصور اللي المستخدم بيكونه في دماغه عن إزاي المنتج شغال."><a href="mental-model.html">النموذج الذهني<span class="en">Mental Model</span></a></li><li data-search="الأنماط المظلمة Dark Patterns dark-patterns تصميمات مقصودة بتدفع المستخدم لقرارات ما كانش هيختارها بإرادته."><a href="dark-patterns.html">الأنماط المظلمة<span class="en">Dark Patterns</span></a></li></ul></div><div class="nav-group" data-group><h2 class="nav-title">البحث</h2><ul><li data-search="البحث الأولي Primary Research primary-research بيانات بتجمعها بنفسك مباشرة من المستخدمين."><a href="primary-research.html">البحث الأولي<span class="en">Primary Research</span></a></li><li data-search="البحث الثانوي Secondary Research secondary-research تحليل معلومات وبيانات موجودة أصلاً بدل ما تجمعها من الصفر."><a href="secondary-research.html">البحث الثانوي<span class="en">Secondary Research</span></a></li><li data-search="بحث السوق Market Research market-research دراسة حجم السوق واحتياجاته واتجاهاته قبل ما تدخله."><a href="market-research.html">بحث السوق<span class="en">Market Research</span></a></li><li data-search="بحث المنافسين Competitor Research competitor-research تحليل المنتجات المنافسة عشان تعرف نقاط قوتها وضعفها والفرص المتاحة."><a href="competitor-research.html">بحث المنافسين<span class="en">Competitor Research</span></a></li></ul></div><div class="nav-group" data-group><h2 class="nav-title">المنتج والاستراتيجية</h2><ul><li data-search="استراتيجية المنتج Product Strategy product-strategy الخطة طويلة المدى اللي بتحدد المنتج لمين، وليه، وإزاي يكسب ميزة تنافسية."><a href="product-strategy.html" class="active">استراتيجية المنتج<span class="en">Product Strategy</span></a></li><li data-search="اكتشاف المنتج Product Discovery product-discovery مرحلة بتتأكد فيها إن الفكرة تستاهل تتبنى قبل ما تبني المنتج كله."><a href="product-discovery.html">اكتشاف المنتج<span class="en">Product Discovery</span></a></li><li data-search="نماذج الأعمال Business Models business-models الطريقة اللي المنتج بيكسب بيها فلوس ويغطي تكلفته."><a href="business-models.html">نماذج الأعمال<span class="en">Business Models</span></a></li></ul></div><div class="nav-group" data-group><h2 class="nav-title">التدفقات والتصميم</h2><ul><li data-search="معمارية المعلومات Information Architecture (IA) information-architecture تنظيم المحتوى وترتيبه عشان المستخدم يلاقي اللي يدوره بسهولة."><a href="information-architecture.html">معمارية المعلومات<span class="en">Information Architecture (IA)</span></a></li><li data-search="تدفق المستخدم User Flow userflow الخطوات اللي المستخدم بيمشي فيها عشان يحقق هدف معين."><a href="userflow.html">تدفق المستخدم<span class="en">User Flow</span></a></li><li data-search="تصميم التفاعل Interaction Design interaction-design تصميم طريقة تفاعل المستخدم مع المنتج واستجابة النظام له."><a href="interaction-design.html">تصميم التفاعل<span class="en">Interaction Design</span></a></li><li data-search="الـ Wireframes Wireframes wireframes رسومات بسيطة بتوضح هيكل الصفحة وترتيب العناصر من غير تفاصيل بصرية."><a href="wireframes.html">الـ Wireframes<span class="en">Wireframes</span></a></li><li data-search="النماذج الأولية (Prototyping) Prototyping prototyping نسخة تفاعلية من التصميم بتحاكي التجربة عشان تختبرها قبل البناء."><a href="prototyping.html">النماذج الأولية (Prototyping)<span class="en">Prototyping</span></a></li></ul></div></nav>
+    </aside>
+    <main class="content" id="top">
 
-      <section>
-        <h2>التعريف</h2>
-        <p>استراتيجية المنتج هي الخطة طويلة المدى اللي بتحدد ليه المنتج موجود، ولمين، وإيه المشكلة اللي بيحلها، وإيه اللي هيتعمل وإيه اللي مش هيتعمل، وإزاي هيكسب ميزة تنافسية.</p>
-      </section>
+      <nav class="crumbs" aria-label="مسار الصفحة">
+        <a href="index.html">الرئيسية</a> / <span>المنتج والاستراتيجية</span>
+      </nav>
 
-      <section>
-        <h2>ليه مهم للمصمم؟</h2>
-        <p>بتعمل بوصلة للفريق، فكل قرار (ميزة جديدة، أولوية، تسعير) بيتقاس على أساسها، ومتبقاش القرارات عشوائية.</p>
-      </section>
+      <article class="term">
+        <header>
+          <h1>استراتيجية المنتج</h1>
+          <p class="en">Product Strategy</p>
+          <p class="muted updated">آخر تحديث: 2026-12-09</p>
+        </header>
 
-      <section class="example">
-        <h2>مثال</h2>
-        <p>قرار إن المنتج يركز على الحجز السريع للعملاء المشغولين بدل ما يكون منصة مقارنة أسعار.</p>
-      </section>
+        <nav class="toc" aria-label="في هذه الصفحة">
+          <p class="toc-title">في هذه الصفحة</p>
+          <ul>
+            <li><a href="#definition">التعريف</a></li>
+            <li><a href="#points">النقاط الأساسية</a></li>
+            <li><a href="#why">ليه مهم للمصمم</a></li>
+            <li><a href="#example">مثال</a></li>
+            <li><a href="#mistakes">أخطاء شائعة</a></li>
+            <li><a href="#sources">مصادر للتعمق</a></li>
+          </ul>
+        </nav>
 
-      <section>
-        <h2>مصطلحات مرتبطة</h2>
-        <ul class="related"><li><a href="product-discovery.html">اكتشاف المنتج</a></li><li><a href="business-models.html">نماذج الأعمال</a></li><li><a href="competitor-research.html">بحث المنافسين</a></li></ul>
-      </section>
+        <section id="definition">
+          <h2>التعريف</h2>
+          <p class="lead">استراتيجية المنتج (Product Strategy) هي خطة عالية المستوى تحدد ما الذي يريد المنتج تحقيقه، ومن يخدم، وكيف سيصل إلى ذلك. وهي تقرر أي المشكلات تستحق الحل للوصول إلى رؤية المنتج، وتقع فوق التكتيكات وخارطة الطريق وعمليات الاكتشاف والتنفيذ.</p>
+        </section>
 
-      <section>
-        <h2>للتعمق (مصادر خارجية)</h2>
-        <ul class="sources"><li><a href="https://www.svpg.com" target="_blank" rel="noopener noreferrer">SVPG (Marty Cagan)</a> <span class="badge">مصدر خارجي</span></li></ul>
-      </section>
-    </article>
-    <p class="muted updated">آخر تحديث: 2026-12-09</p>
+        <section id="points">
+          <h2>النقاط الأساسية</h2>
+          <ol class="points"><li class="point"><span class="num">01</span><div><h3>الفرق بين الرؤية والاستراتيجية</h3><p>الرؤية صورة مُلهمة للمستقبل تمتد عادةً لسنوات، أما الاستراتيجية فهي النهج الذي يحوّل تلك الرؤية إلى واقع، وتفاصيل التنفيذ تُعد تكتيكات.</p></div></li><li class="point"><span class="num">02</span><div><h3>التركيز والمفاضلات</h3><p>تقتضي الاستراتيجية اختيار عدد قليل من الأهداف الأهم، وقبول تأجيل كثير من الأعمال الأخرى، لأن محاولة إرضاء الجميع تنتهي عادةً بعدم إرضاء أحد.</p></div></li><li class="point"><span class="num">03</span><div><h3>التعلم من الأدلة</h3><p>تُبنى الاستراتيجية على ما يُستخلص من بيانات العملاء والمنافسين وتغيرات السوق والتقنيات الجديدة، بهدف تحديد الروافع التي تُحدث أثراً فعلياً.</p></div></li><li class="point"><span class="num">04</span><div><h3>إسناد الأهداف للفرق</h3><p>تُوزَّع الأهداف على فرق محددة مع السياق اللازم لحل مشكلاتها، ثم تُعدَّل المسارات مع تقدم الفرق أو ظهور العقبات، دون إدارة دقيقة لكل تفصيلة.</p></div></li><li class="point"><span class="num">05</span><div><h3>تجنب فرق الميزات</h3><p>من دون استراتيجية واضحة قد تتحول المؤسسة إلى فرق تشحن العمل باستمرار دون أن تقترب من أهدافها، خصوصاً عندما تُدار الأعمال بقوائم طويلة من الطلبات.</p></div></li></ol>
+        </section>
+
+        <section id="why">
+          <h2>ليه مهم للمصمم؟</h2>
+          <p>تمنح الاستراتيجية الفرق فهماً مشتركاً لكيفية إسهام عملها في الأهداف الأوسع، وتساعد على ترتيب أولويات خارطة الطريق حتى لا يُهدر الوقت والموارد في أعمال خاطئة. كما توفر مرجعاً متسقاً لاتخاذ القرارات عندما تتغير الخطط أو الموارد.</p>
+        </section>
+
+        <section id="example" class="example">
+          <h2>مثال</h2>
+          <p>تطبيق توصيل طعام يقرر أن هدفه للربع القادم رفع نسبة العملاء الذين يعودون لإعادة الطلب، فيركز الفريق على تجربة إعادة الطلب ويؤجل ميزات جديدة تستهدف مطاعم إضافية.</p>
+        </section>
+
+        <section id="mistakes">
+          <h2>أخطاء شائعة</h2>
+          <ul class="mistakes"><li>الخلط بين الاستراتيجية وقائمة الميزات أو خارطة الطريق، مع أن التفاصيل تكتيكات لا تُعد استراتيجية في حد ذاتها.</li><li>محاولة تحقيق أهداف كثيرة في وقت واحد، فلا يحظى أي هدف بتأثير حقيقي.</li><li>اعتماد استراتيجية ثابتة دون مراجعتها عند ظهور معطيات جديدة من السوق أو من بيانات المستخدمين.</li></ul>
+        </section>
+
+        <section id="sources">
+          <h2>مصادر للتعمق</h2>
+          <p class="muted">الروابط دي مصادر خارجية، وبنعرضها للتعمق. المحتوى فوق مكتوب بتلخيص ليها.</p>
+          <ul class="sources"><li><a href="https://www.svpg.com/product-strategy-overview/" target="_blank" rel="noopener noreferrer">Product Strategy - Overview - Silicon Valley Product Group : Silicon Valley Product Group</a><span class="badge">مصدر خارجي</span><p class="muted">يعرّف مكونات الاستراتيجية الأربعة: التركيز والرؤى والتنفيذ والإدارة المستمرة.</p></li><li><a href="https://www.svpg.com/vision-vs-strategy/" target="_blank" rel="noopener noreferrer">Vision vs. Strategy - Silicon Valley Product Group : Silicon Valley Product Group</a><span class="badge">مصدر خارجي</span><p class="muted">يفرّق بين الرؤية والاستراتيجية والتكتيكات بحسب الأفق الزمني والغرض.</p></li><li><a href="https://www.productplan.com/glossary/product-strategy" target="_blank" rel="noopener noreferrer">product strategy</a><span class="badge">مصدر خارجي</span><p class="muted">تعريف موجز يربط الاستراتيجية بالأهداف القابلة للقياس وبفوائدها للفرق.</p></li></ul>
+        </section>
+
+        <section>
+          <h2>مصطلحات مرتبطة</h2>
+          <ul class="related"><li><a href="product-discovery.html">اكتشاف المنتج</a></li><li><a href="business-models.html">نماذج الأعمال</a></li><li><a href="competitor-research.html">بحث المنافسين</a></li></ul>
+        </section>
+
+        <nav class="pager" aria-label="التنقل بين المصطلحات"><a class="pager-link prev" href="competitor-research.html"><span>السابق</span>بحث المنافسين</a><a class="pager-link next" href="product-discovery.html"><span>التالي</span>اكتشاف المنتج</a></nav>
+      </article>
     
-  </main>
-  <footer class="site-footer">
-    <div class="wrap">
-      <p>آخر تحديث: 2026-12-09. المصادر الخارجية ملك لأصحابها، والروابط للتعمق فقط.</p>
-    </div>
-  </footer>
+    </main>
+  </div>
   <script src="app.js" defer></script>
 </body>
 </html>

@@ -5,155 +5,50 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>مرجع المصطلحات | مرجع المصطلحات</title>
   <meta name="description" content="كل مصطلحات UI/UX وتصميم المنتجات الرقمية في مكان واحد، مع مصادر للتعمق">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <header class="site-header">
-    <div class="wrap header-inner">
+    <div class="header-inner">
       <a class="brand" href="index.html">مرجع المصطلحات</a>
       <span class="tagline">كل مصطلحات UI/UX وتصميم المنتجات الرقمية في مكان واحد، مع مصادر للتعمق</span>
     </div>
   </header>
-  <main class="wrap">
+  <div class="layout">
 
-    <section class="hero">
-      <h1>كل مصطلحات UI/UX وتصميم المنتجات الرقمية في مكان واحد، مع مصادر للتعمق</h1>
+    <aside class="sidebar" id="sidebar" aria-label="قائمة المصطلحات">
       <label class="search">
         <span class="sr-only">ابحث عن مصطلح</span>
-        <input type="search" id="search" placeholder="ابحث عن مصطلح، مثلاً: Userflow أو قوانين" autocomplete="off">
+        <input type="search" id="search" placeholder="ابحث عن مصطلح" autocomplete="off">
       </label>
       <p class="muted count" id="count"></p>
-    </section>
-    <p class="empty" id="empty" hidden>مفيش مصطلح بالاسم ده لسه. جرّب كلمة تانية.</p>
-    
-      <section class="category" id="psychology">
-        <header>
-          <h2>علم النفس والسلوك</h2>
-          <p class="muted">ليه الناس بتتصرف كده قدام الشاشة</p>
-        </header>
-        <div class="grid">
-          <a class="card" href="ux-laws.html" data-search="قوانين UX UX Laws ux-laws مجموعة مبادئ نفسية مبنية على أبحاث الإدراك، بتساعدك تتخذ قرارات تصميم أدق.">
-            <h3>قوانين UX</h3>
-            <p class="en">UX Laws</p>
-            <p>مجموعة مبادئ نفسية مبنية على أبحاث الإدراك، بتساعدك تتخذ قرارات تصميم أدق.</p>
-          </a>
-          <a class="card" href="gestalt-principles.html" data-search="مبادئ الجشطالت Gestalt Principles gestalt-principles نظرية في الإدراك البصري بتقول إن العقل بيشوف المجموعات كوحدة واحدة مش عناصر منفصلة.">
-            <h3>مبادئ الجشطالت</h3>
-            <p class="en">Gestalt Principles</p>
-            <p>نظرية في الإدراك البصري بتقول إن العقل بيشوف المجموعات كوحدة واحدة مش عناصر منفصلة.</p>
-          </a>
-          <a class="card" href="user-psychology.html" data-search="سيكولوجية المستخدم User Psychology user-psychology فهم الدوافع والعادات والانحيازات اللي بتحكم سلوك الناس مع المنتجات.">
-            <h3>سيكولوجية المستخدم</h3>
-            <p class="en">User Psychology</p>
-            <p>فهم الدوافع والعادات والانحيازات اللي بتحكم سلوك الناس مع المنتجات.</p>
-          </a>
-          <a class="card" href="mental-model.html" data-search="النموذج الذهني Mental Model mental-model التصور اللي المستخدم بيكونه في دماغه عن إزاي المنتج شغال.">
-            <h3>النموذج الذهني</h3>
-            <p class="en">Mental Model</p>
-            <p>التصور اللي المستخدم بيكونه في دماغه عن إزاي المنتج شغال.</p>
-          </a>
-          <a class="card" href="dark-patterns.html" data-search="الأنماط المظلمة Dark Patterns dark-patterns تصميمات مقصودة بتدفع المستخدم لقرارات ما كانش هيختارها بإرادته.">
-            <h3>الأنماط المظلمة</h3>
-            <p class="en">Dark Patterns</p>
-            <p>تصميمات مقصودة بتدفع المستخدم لقرارات ما كانش هيختارها بإرادته.</p>
-          </a>
-        </div>
+      <p class="empty" id="empty" hidden>مفيش مصطلح بالاسم ده. جرّب كلمة تانية.</p>
+      <nav><div class="nav-group" data-group><h2 class="nav-title">علم النفس والسلوك</h2><ul><li data-search="قوانين UX UX Laws ux-laws مجموعة مبادئ نفسية مبنية على أبحاث الإدراك، بتساعدك تتخذ قرارات تصميم أدق."><a href="ux-laws.html">قوانين UX<span class="en">UX Laws</span></a></li><li data-search="مبادئ الجشطالت Gestalt Principles gestalt-principles نظرية في الإدراك البصري بتقول إن العقل بيشوف المجموعات كوحدة واحدة مش عناصر منفصلة."><a href="gestalt-principles.html">مبادئ الجشطالت<span class="en">Gestalt Principles</span></a></li><li data-search="سيكولوجية المستخدم User Psychology user-psychology فهم الدوافع والعادات والانحيازات اللي بتحكم سلوك الناس مع المنتجات."><a href="user-psychology.html">سيكولوجية المستخدم<span class="en">User Psychology</span></a></li><li data-search="النموذج الذهني Mental Model mental-model التصور اللي المستخدم بيكونه في دماغه عن إزاي المنتج شغال."><a href="mental-model.html">النموذج الذهني<span class="en">Mental Model</span></a></li><li data-search="الأنماط المظلمة Dark Patterns dark-patterns تصميمات مقصودة بتدفع المستخدم لقرارات ما كانش هيختارها بإرادته."><a href="dark-patterns.html">الأنماط المظلمة<span class="en">Dark Patterns</span></a></li></ul></div><div class="nav-group" data-group><h2 class="nav-title">البحث</h2><ul><li data-search="البحث الأولي Primary Research primary-research بيانات بتجمعها بنفسك مباشرة من المستخدمين."><a href="primary-research.html">البحث الأولي<span class="en">Primary Research</span></a></li><li data-search="البحث الثانوي Secondary Research secondary-research تحليل معلومات وبيانات موجودة أصلاً بدل ما تجمعها من الصفر."><a href="secondary-research.html">البحث الثانوي<span class="en">Secondary Research</span></a></li><li data-search="بحث السوق Market Research market-research دراسة حجم السوق واحتياجاته واتجاهاته قبل ما تدخله."><a href="market-research.html">بحث السوق<span class="en">Market Research</span></a></li><li data-search="بحث المنافسين Competitor Research competitor-research تحليل المنتجات المنافسة عشان تعرف نقاط قوتها وضعفها والفرص المتاحة."><a href="competitor-research.html">بحث المنافسين<span class="en">Competitor Research</span></a></li></ul></div><div class="nav-group" data-group><h2 class="nav-title">المنتج والاستراتيجية</h2><ul><li data-search="استراتيجية المنتج Product Strategy product-strategy الخطة طويلة المدى اللي بتحدد المنتج لمين، وليه، وإزاي يكسب ميزة تنافسية."><a href="product-strategy.html">استراتيجية المنتج<span class="en">Product Strategy</span></a></li><li data-search="اكتشاف المنتج Product Discovery product-discovery مرحلة بتتأكد فيها إن الفكرة تستاهل تتبنى قبل ما تبني المنتج كله."><a href="product-discovery.html">اكتشاف المنتج<span class="en">Product Discovery</span></a></li><li data-search="نماذج الأعمال Business Models business-models الطريقة اللي المنتج بيكسب بيها فلوس ويغطي تكلفته."><a href="business-models.html">نماذج الأعمال<span class="en">Business Models</span></a></li></ul></div><div class="nav-group" data-group><h2 class="nav-title">التدفقات والتصميم</h2><ul><li data-search="معمارية المعلومات Information Architecture (IA) information-architecture تنظيم المحتوى وترتيبه عشان المستخدم يلاقي اللي يدوره بسهولة."><a href="information-architecture.html">معمارية المعلومات<span class="en">Information Architecture (IA)</span></a></li><li data-search="تدفق المستخدم User Flow userflow الخطوات اللي المستخدم بيمشي فيها عشان يحقق هدف معين."><a href="userflow.html">تدفق المستخدم<span class="en">User Flow</span></a></li><li data-search="تصميم التفاعل Interaction Design interaction-design تصميم طريقة تفاعل المستخدم مع المنتج واستجابة النظام له."><a href="interaction-design.html">تصميم التفاعل<span class="en">Interaction Design</span></a></li><li data-search="الـ Wireframes Wireframes wireframes رسومات بسيطة بتوضح هيكل الصفحة وترتيب العناصر من غير تفاصيل بصرية."><a href="wireframes.html">الـ Wireframes<span class="en">Wireframes</span></a></li><li data-search="النماذج الأولية (Prototyping) Prototyping prototyping نسخة تفاعلية من التصميم بتحاكي التجربة عشان تختبرها قبل البناء."><a href="prototyping.html">النماذج الأولية (Prototyping)<span class="en">Prototyping</span></a></li></ul></div></nav>
+    </aside>
+    <main class="content" id="top">
+
+      <p class="crumbs">مرجع المصطلحات</p>
+      <h1>كل مصطلحات UI/UX وتصميم المنتجات الرقمية في مكان واحد، مع مصادر للتعمق</h1>
+      <p class="muted">آخر تحديث: 2026-12-09</p>
+
+      <section class="essentials">
+        <h2>ابدأ من هنا</h2>
+        <div class="grid"><a class="card" href="ux-laws.html"><span class="num">01</span><h3>قوانين UX</h3><p>مجموعة مبادئ نفسية مبنية على أبحاث الإدراك، بتساعدك تتخذ قرارات تصميم أدق.</p></a><a class="card" href="gestalt-principles.html"><span class="num">02</span><h3>مبادئ الجشطالت</h3><p>نظرية في الإدراك البصري بتقول إن العقل بيشوف المجموعات كوحدة واحدة مش عناصر منفصلة.</p></a><a class="card" href="user-psychology.html"><span class="num">03</span><h3>سيكولوجية المستخدم</h3><p>فهم الدوافع والعادات والانحيازات اللي بتحكم سلوك الناس مع المنتجات.</p></a><a class="card" href="mental-model.html"><span class="num">04</span><h3>النموذج الذهني</h3><p>التصور اللي المستخدم بيكونه في دماغه عن إزاي المنتج شغال.</p></a><a class="card" href="dark-patterns.html"><span class="num">05</span><h3>الأنماط المظلمة</h3><p>تصميمات مقصودة بتدفع المستخدم لقرارات ما كانش هيختارها بإرادته.</p></a></div>
       </section>
-      <section class="category" id="research">
-        <header>
-          <h2>البحث</h2>
-          <p class="muted">إزاي تعرف المستخدم والسوق قبل ما تصمم</p>
-        </header>
-        <div class="grid">
-          <a class="card" href="primary-research.html" data-search="البحث الأولي Primary Research primary-research بيانات بتجمعها بنفسك مباشرة من المستخدمين.">
-            <h3>البحث الأولي</h3>
-            <p class="en">Primary Research</p>
-            <p>بيانات بتجمعها بنفسك مباشرة من المستخدمين.</p>
-          </a>
-          <a class="card" href="secondary-research.html" data-search="البحث الثانوي Secondary Research secondary-research تحليل معلومات وبيانات موجودة أصلاً بدل ما تجمعها من الصفر.">
-            <h3>البحث الثانوي</h3>
-            <p class="en">Secondary Research</p>
-            <p>تحليل معلومات وبيانات موجودة أصلاً بدل ما تجمعها من الصفر.</p>
-          </a>
-          <a class="card" href="market-research.html" data-search="بحث السوق Market Research market-research دراسة حجم السوق واحتياجاته واتجاهاته قبل ما تدخله.">
-            <h3>بحث السوق</h3>
-            <p class="en">Market Research</p>
-            <p>دراسة حجم السوق واحتياجاته واتجاهاته قبل ما تدخله.</p>
-          </a>
-          <a class="card" href="competitor-research.html" data-search="بحث المنافسين Competitor Research competitor-research تحليل المنتجات المنافسة عشان تعرف نقاط قوتها وضعفها والفرص المتاحة.">
-            <h3>بحث المنافسين</h3>
-            <p class="en">Competitor Research</p>
-            <p>تحليل المنتجات المنافسة عشان تعرف نقاط قوتها وضعفها والفرص المتاحة.</p>
-          </a>
-        </div>
-      </section>
-      <section class="category" id="product">
-        <header>
-          <h2>المنتج والاستراتيجية</h2>
-          <p class="muted">ليه المنتج موجود وإزاي بيكسب</p>
-        </header>
-        <div class="grid">
-          <a class="card" href="product-strategy.html" data-search="استراتيجية المنتج Product Strategy product-strategy الخطة طويلة المدى اللي بتحدد المنتج لمين، وليه، وإزاي يكسب ميزة تنافسية.">
-            <h3>استراتيجية المنتج</h3>
-            <p class="en">Product Strategy</p>
-            <p>الخطة طويلة المدى اللي بتحدد المنتج لمين، وليه، وإزاي يكسب ميزة تنافسية.</p>
-          </a>
-          <a class="card" href="product-discovery.html" data-search="اكتشاف المنتج Product Discovery product-discovery مرحلة بتتأكد فيها إن الفكرة تستاهل تتبنى قبل ما تبني المنتج كله.">
-            <h3>اكتشاف المنتج</h3>
-            <p class="en">Product Discovery</p>
-            <p>مرحلة بتتأكد فيها إن الفكرة تستاهل تتبنى قبل ما تبني المنتج كله.</p>
-          </a>
-          <a class="card" href="business-models.html" data-search="نماذج الأعمال Business Models business-models الطريقة اللي المنتج بيكسب بيها فلوس ويغطي تكلفته.">
-            <h3>نماذج الأعمال</h3>
-            <p class="en">Business Models</p>
-            <p>الطريقة اللي المنتج بيكسب بيها فلوس ويغطي تكلفته.</p>
-          </a>
-        </div>
-      </section>
-      <section class="category" id="flows">
-        <header>
-          <h2>التدفقات والتصميم</h2>
-          <p class="muted">إزاي تبني التجربة خطوة خطوة</p>
-        </header>
-        <div class="grid">
-          <a class="card" href="information-architecture.html" data-search="معمارية المعلومات Information Architecture (IA) information-architecture تنظيم المحتوى وترتيبه عشان المستخدم يلاقي اللي يدوره بسهولة.">
-            <h3>معمارية المعلومات</h3>
-            <p class="en">Information Architecture (IA)</p>
-            <p>تنظيم المحتوى وترتيبه عشان المستخدم يلاقي اللي يدوره بسهولة.</p>
-          </a>
-          <a class="card" href="userflow.html" data-search="تدفق المستخدم User Flow userflow الخطوات اللي المستخدم بيمشي فيها عشان يحقق هدف معين.">
-            <h3>تدفق المستخدم</h3>
-            <p class="en">User Flow</p>
-            <p>الخطوات اللي المستخدم بيمشي فيها عشان يحقق هدف معين.</p>
-          </a>
-          <a class="card" href="interaction-design.html" data-search="تصميم التفاعل Interaction Design interaction-design تصميم طريقة تفاعل المستخدم مع المنتج واستجابة النظام له.">
-            <h3>تصميم التفاعل</h3>
-            <p class="en">Interaction Design</p>
-            <p>تصميم طريقة تفاعل المستخدم مع المنتج واستجابة النظام له.</p>
-          </a>
-          <a class="card" href="wireframes.html" data-search="الـ Wireframes Wireframes wireframes رسومات بسيطة بتوضح هيكل الصفحة وترتيب العناصر من غير تفاصيل بصرية.">
-            <h3>الـ Wireframes</h3>
-            <p class="en">Wireframes</p>
-            <p>رسومات بسيطة بتوضح هيكل الصفحة وترتيب العناصر من غير تفاصيل بصرية.</p>
-          </a>
-          <a class="card" href="prototyping.html" data-search="النماذج الأولية (Prototyping) Prototyping prototyping نسخة تفاعلية من التصميم بتحاكي التجربة عشان تختبرها قبل البناء.">
-            <h3>النماذج الأولية (Prototyping)</h3>
-            <p class="en">Prototyping</p>
-            <p>نسخة تفاعلية من التصميم بتحاكي التجربة عشان تختبرها قبل البناء.</p>
-          </a>
-        </div>
+
+      <section class="category" id="psychology" data-group><h2>علم النفس والسلوك</h2><p class="muted">ليه الناس بتتصرف كده قدام الشاشة</p><div class="grid"><a class="card" href="ux-laws.html" data-search="قوانين UX UX Laws مجموعة مبادئ نفسية مبنية على أبحاث الإدراك، بتساعدك تتخذ قرارات تصميم أدق."><h3>قوانين UX</h3><p class="en">UX Laws</p><p>مجموعة مبادئ نفسية مبنية على أبحاث الإدراك، بتساعدك تتخذ قرارات تصميم أدق.</p></a><a class="card" href="gestalt-principles.html" data-search="مبادئ الجشطالت Gestalt Principles نظرية في الإدراك البصري بتقول إن العقل بيشوف المجموعات كوحدة واحدة مش عناصر منفصلة."><h3>مبادئ الجشطالت</h3><p class="en">Gestalt Principles</p><p>نظرية في الإدراك البصري بتقول إن العقل بيشوف المجموعات كوحدة واحدة مش عناصر منفصلة.</p></a><a class="card" href="user-psychology.html" data-search="سيكولوجية المستخدم User Psychology فهم الدوافع والعادات والانحيازات اللي بتحكم سلوك الناس مع المنتجات."><h3>سيكولوجية المستخدم</h3><p class="en">User Psychology</p><p>فهم الدوافع والعادات والانحيازات اللي بتحكم سلوك الناس مع المنتجات.</p></a><a class="card" href="mental-model.html" data-search="النموذج الذهني Mental Model التصور اللي المستخدم بيكونه في دماغه عن إزاي المنتج شغال."><h3>النموذج الذهني</h3><p class="en">Mental Model</p><p>التصور اللي المستخدم بيكونه في دماغه عن إزاي المنتج شغال.</p></a><a class="card" href="dark-patterns.html" data-search="الأنماط المظلمة Dark Patterns تصميمات مقصودة بتدفع المستخدم لقرارات ما كانش هيختارها بإرادته."><h3>الأنماط المظلمة</h3><p class="en">Dark Patterns</p><p>تصميمات مقصودة بتدفع المستخدم لقرارات ما كانش هيختارها بإرادته.</p></a></div></section><section class="category" id="research" data-group><h2>البحث</h2><p class="muted">إزاي تعرف المستخدم والسوق قبل ما تصمم</p><div class="grid"><a class="card" href="primary-research.html" data-search="البحث الأولي Primary Research بيانات بتجمعها بنفسك مباشرة من المستخدمين."><h3>البحث الأولي</h3><p class="en">Primary Research</p><p>بيانات بتجمعها بنفسك مباشرة من المستخدمين.</p></a><a class="card" href="secondary-research.html" data-search="البحث الثانوي Secondary Research تحليل معلومات وبيانات موجودة أصلاً بدل ما تجمعها من الصفر."><h3>البحث الثانوي</h3><p class="en">Secondary Research</p><p>تحليل معلومات وبيانات موجودة أصلاً بدل ما تجمعها من الصفر.</p></a><a class="card" href="market-research.html" data-search="بحث السوق Market Research دراسة حجم السوق واحتياجاته واتجاهاته قبل ما تدخله."><h3>بحث السوق</h3><p class="en">Market Research</p><p>دراسة حجم السوق واحتياجاته واتجاهاته قبل ما تدخله.</p></a><a class="card" href="competitor-research.html" data-search="بحث المنافسين Competitor Research تحليل المنتجات المنافسة عشان تعرف نقاط قوتها وضعفها والفرص المتاحة."><h3>بحث المنافسين</h3><p class="en">Competitor Research</p><p>تحليل المنتجات المنافسة عشان تعرف نقاط قوتها وضعفها والفرص المتاحة.</p></a></div></section><section class="category" id="product" data-group><h2>المنتج والاستراتيجية</h2><p class="muted">ليه المنتج موجود وإزاي بيكسب</p><div class="grid"><a class="card" href="product-strategy.html" data-search="استراتيجية المنتج Product Strategy الخطة طويلة المدى اللي بتحدد المنتج لمين، وليه، وإزاي يكسب ميزة تنافسية."><h3>استراتيجية المنتج</h3><p class="en">Product Strategy</p><p>الخطة طويلة المدى اللي بتحدد المنتج لمين، وليه، وإزاي يكسب ميزة تنافسية.</p></a><a class="card" href="product-discovery.html" data-search="اكتشاف المنتج Product Discovery مرحلة بتتأكد فيها إن الفكرة تستاهل تتبنى قبل ما تبني المنتج كله."><h3>اكتشاف المنتج</h3><p class="en">Product Discovery</p><p>مرحلة بتتأكد فيها إن الفكرة تستاهل تتبنى قبل ما تبني المنتج كله.</p></a><a class="card" href="business-models.html" data-search="نماذج الأعمال Business Models الطريقة اللي المنتج بيكسب بيها فلوس ويغطي تكلفته."><h3>نماذج الأعمال</h3><p class="en">Business Models</p><p>الطريقة اللي المنتج بيكسب بيها فلوس ويغطي تكلفته.</p></a></div></section><section class="category" id="flows" data-group><h2>التدفقات والتصميم</h2><p class="muted">إزاي تبني التجربة خطوة خطوة</p><div class="grid"><a class="card" href="information-architecture.html" data-search="معمارية المعلومات Information Architecture (IA) تنظيم المحتوى وترتيبه عشان المستخدم يلاقي اللي يدوره بسهولة."><h3>معمارية المعلومات</h3><p class="en">Information Architecture (IA)</p><p>تنظيم المحتوى وترتيبه عشان المستخدم يلاقي اللي يدوره بسهولة.</p></a><a class="card" href="userflow.html" data-search="تدفق المستخدم User Flow الخطوات اللي المستخدم بيمشي فيها عشان يحقق هدف معين."><h3>تدفق المستخدم</h3><p class="en">User Flow</p><p>الخطوات اللي المستخدم بيمشي فيها عشان يحقق هدف معين.</p></a><a class="card" href="interaction-design.html" data-search="تصميم التفاعل Interaction Design تصميم طريقة تفاعل المستخدم مع المنتج واستجابة النظام له."><h3>تصميم التفاعل</h3><p class="en">Interaction Design</p><p>تصميم طريقة تفاعل المستخدم مع المنتج واستجابة النظام له.</p></a><a class="card" href="wireframes.html" data-search="الـ Wireframes Wireframes رسومات بسيطة بتوضح هيكل الصفحة وترتيب العناصر من غير تفاصيل بصرية."><h3>الـ Wireframes</h3><p class="en">Wireframes</p><p>رسومات بسيطة بتوضح هيكل الصفحة وترتيب العناصر من غير تفاصيل بصرية.</p></a><a class="card" href="prototyping.html" data-search="النماذج الأولية (Prototyping) Prototyping نسخة تفاعلية من التصميم بتحاكي التجربة عشان تختبرها قبل البناء."><h3>النماذج الأولية (Prototyping)</h3><p class="en">Prototyping</p><p>نسخة تفاعلية من التصميم بتحاكي التجربة عشان تختبرها قبل البناء.</p></a></div></section>
+
+      <section class="for-ai">
+        <h2>للمطورين والـ AI</h2>
+        <p>كل المحتوى موجود في <code>data.json</code>. عدّله وشغّل <code>python3 build.py</code> عشان الصفحات تتحدث.</p>
       </section>
     
-  </main>
-  <footer class="site-footer">
-    <div class="wrap">
-      <p>آخر تحديث: 2026-12-09. المصادر الخارجية ملك لأصحابها، والروابط للتعمق فقط.</p>
-    </div>
-  </footer>
+    </main>
+  </div>
   <script src="app.js" defer></script>
 </body>
 </html>
